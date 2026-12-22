@@ -7,12 +7,12 @@ import { fileURLToPath } from "url";
 
 dotenv.config();
 
-const aws={
-  region: process.env.AWS_REGION,
-  accessKeyId: process.env.AWS_ACCESS_KEY_ID,
-  secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY,
-  bucket: process.env.AWS_S3_BUCKET_NAME
-}
+// const aws={
+//   region: process.env.AWS_REGION,
+//   accessKeyId: process.env.AWS_ACCESS_KEY_ID,
+//   secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY,
+//   bucket: process.env.AWS_S3_BUCKET_NAME
+// }
 
 const cloudinary = {
   cloudName: process.env.CLOUDINARY_CLOUD_NAME,
@@ -45,7 +45,6 @@ export default {
   stripe_cancel_url: process.env.STRIPE_CANCEL_URL,
   client_origin: process.env.CLIENT_ORIGIN,
 
-  aws ,
   cloudinary 
 
 };
